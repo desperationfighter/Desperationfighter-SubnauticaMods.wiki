@@ -41,4 +41,3 @@ Conclusion:
 
     - Special Thanks to all the other modders that helped the author to make this mod possible!
     - Special Thanks to Mimes for Nexus description translation﻿.
-    - Github Repo: https://github.com/desperationfighter/Desperationfighter-SubnauticaMods/tree/master/CyclopsEngineOverheatSettings
