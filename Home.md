@@ -12,35 +12,45 @@ _Don't use Mods that are created for the Other Game !_
 `-> Item are not longer automaticly added to the Quickslots. You can allow exceptions for your favorite tools.`
 
 2. Cyclops Engine Overheat Cyclops Engine Overheat Settings 
+
 `-> You can configure the Cyclops Engine like you wish. For example disabling the Overheat.`
 
 3. Metal Hands
+
 `-> Lets you build some upgrades that allow to instant break and collect ressources.`
 
 4. More Pathfinder Nodes
+
 `-> Lets you place more Notes on the Pathfinder Tool. You can also configure the Energy usage.`
 
 ## Mods for Below Zero
 
 1. Disable Auto-add to Quickslots BZ
+
 `-> Item are not longer automaticly added to the Quickslots. You can allow exceptions for your favorite tools.`
 
 2. Metal Hands BZ
+
 `-> Lets you build some upgrades that allow to instant break and collect ressources.`
 
 3. More Pathfinder Nodes BZ
+
 `-> Lets you place more Notes on the Pathfinder Tool. You can also configure the Energy usage.`
 
 4. Storage Info BZ
+
 `-> Shows you how much items are stored and can be stored on the Locker or Storages you are locking at without opening it.`
 
 5. BetterThumper
+
 `-> Lets you configure the Range and more of the Thumper. Don't be afraid anymore !`
 
 6. Snowfox Cloak Module
+
 `-> Adds a additional Module that increases the function of the Reduction Module.`
 
 
 ## NOT Mods:
 1. Logfile Highlinier for QMM
+
 `-> A Notepad++ syntax for easy logfile reading. Helpfully when you read many logfiles. THIS IS NOT A MOD !`
