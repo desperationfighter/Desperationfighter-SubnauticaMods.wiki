@@ -51,6 +51,6 @@ _Don't use Mods that are created for the Other Game !_
 
 
 ## NOT Mods:
-1. Logfile Highlinier for QMM
+1. Logfile Highliner for QMM
 
 `-> A Notepad++ syntax for easy logfile reading. Helpfully when you read many logfiles. THIS IS NOT A MOD !`
