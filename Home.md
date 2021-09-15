@@ -8,6 +8,7 @@ _Don't use Mods that are created for the Other Game !_
 ## Mods for Subnautica (Base Game)
 
 1. Disable Auto-add to Quickslots (DAATQS)
+
 `-> Item are not longer automaticly added to the Quickslots. You can allow exceptions for your favorite tools.`
 
 2. Cyclops Engine Overheat Cyclops Engine Overheat Settings 
