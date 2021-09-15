@@ -11,17 +11,17 @@ _Don't use Mods that are created for the Other Game !_
 
 `-> Item are not longer automaticly added to the Quickslots. You can allow exceptions for your favorite tools.`
 
-2. Cyclops Engine Overheat Cyclops Engine Overheat Settings 
-
-`-> You can configure the Cyclops Engine like you wish. For example disabling the Overheat.`
-
-3. Metal Hands
+2. Metal Hands
 
 `-> Lets you build some upgrades that allow to instant break and collect ressources.`
 
-4. More Pathfinder Nodes
+3. More Pathfinder Nodes
 
 `-> Lets you place more Notes on the Pathfinder Tool. You can also configure the Energy usage.`
+
+4. Cyclops Engine Overheat Settings 
+
+`-> You can configure the Cyclops Engine like you wish. For example disabling the Overheat.`
 
 ## Mods for Below Zero
 
