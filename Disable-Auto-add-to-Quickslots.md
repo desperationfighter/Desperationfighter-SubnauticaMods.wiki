@@ -1,3 +1,10 @@
+requirements
+QModManager 4 - Minimum 4.0.2.6
+SMLHelper (Modding Helper) - Minimum 2.9.2
+VersionChecker - Minimum 1.2.1 (OPTIONAL)
+
+***
+
 DAATQS - Disables the Auto adding of items to the Quickslots.
 For example picking up a Fish will not result in adding it to the Quickslotbar.
 Only you choose what Item you want in the Quickslotbar.
