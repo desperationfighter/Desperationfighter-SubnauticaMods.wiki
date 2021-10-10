@@ -5,6 +5,10 @@ For downloading the Mods please only use the "Release Page" -> [https://github.c
 For most most there is a BZ Version. So if you searching for Below Zero just scroll down a bit. 
 _Don't use Mods that are created for the Other Game !_
 
+IF YOU NEED HELP INSTALLING OR RUNNING THIS MODS
+You can ask for help on the Subnautica Modding Discord
+https://discord.gg/UpWuWwq 
+
 ## Mods for Subnautica (Base Game)
 
 1. Disable Auto-add to Quickslots (DAATQS)
