@@ -1,7 +1,7 @@
 requirements
-QModManager 4 - Minimum 4.0.2.6
-SMLHelper (Modding Helper) - Minimum 2.9.2
-VersionChecker - Minimum 1.2.1 (OPTIONAL)
+* QModManager 4 - Minimum 4.0.2.6
+* SMLHelper (Modding Helper) - Minimum 2.9.2
+* VersionChecker - Minimum 1.2.1 (OPTIONAL)
 
 ***
 
