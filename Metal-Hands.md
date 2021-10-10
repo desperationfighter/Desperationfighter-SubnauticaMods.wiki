@@ -1,3 +1,11 @@
+requirements
+* Custom Databoxes - Minimum 1.1
+* QModManager 4 - Minimum 4.0.2.6
+* SMLHelper (Modding Helper) - Minimum 2.9.2
+* VersionChecker - Minimum 1.2.1 (OPTIONAL)
+
+***
+
 This Mod adds a new Gloves with a feature to instandly break Ressouces.
 In the next Tier it collect the broken Items directly into the Inventory.
 There are Gloves for the Player that enables this feature.
