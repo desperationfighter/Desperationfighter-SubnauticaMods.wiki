@@ -25,5 +25,5 @@ Currently no plans.
 Feel free to inform me if you want any translation. I will try to integrate it.
 
 Special Thanks
-to Dingo/saipop for the original idea of this Mod from the Base Game Storage Info - At a Glance (Warning my mod is NOT a direct Port of it !)
+to [Dingo/saipop](https://www.nexusmods.com/subnautica/users/985851)  for the original idea of this Mod from the Base Game [Storage Info - At a Glance](https://www.nexusmods.com/subnautica/mods/229) (Warning my mod is NOT a direct Port of it !)
 to Metious and DaWracka for help on my first Transpiler work.
