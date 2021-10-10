@@ -1,3 +1,9 @@
+requirements
+QModManager 4 	Minimum 4.0.4
+VersionChecker 	Minimum 1.2.1 (OPTIONAL)
+***
+
+
 This Mod shows additional information about the current fill status of a Locker.
 This works with all Locker that are currently ingame.
 
