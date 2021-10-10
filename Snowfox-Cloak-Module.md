@@ -1,3 +1,10 @@
+requirements
+* QModManager 4 - 4.1.4
+* SMLHelper Zero - 2.9.7
+* VersionChecker - A version checking utility for Subnautica Below Zero mods - Minimum 1.3.1.1 (OPTIONAL)
+
+***
+
 Experimental Precurser Crossed Technology. Adds a MK2 Like Cloaking Module for the Snowfox Icework Reduction Module.
 So you have more Time to discover the World.
 
