@@ -1,3 +1,10 @@
+requirements
+* QModManager 4 - 4.0.4
+* SMLHelper Zero - 2.9.3
+* VersionChecker - (Optional) 1.2.1
+
+***
+
 This Mod let you modifiy the Maximum Node Cound and the Energy Consumtion of every deployed Node
 
 And thats it !
