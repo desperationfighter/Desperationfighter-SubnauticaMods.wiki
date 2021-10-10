@@ -1,3 +1,10 @@
+requirements
+* QModManager 4 - 4.1.4
+* SMLHelper Zero - 2.9.7
+* VersionChecker - A version checking utility for Subnautica Below Zero mods - Minimum 1.3.1.1 (OPTIONAL)
+
+***
+
 DAATQS - Disables the Auto adding of items to the Quickslots.(Below Zero Version)
 For example picking up a Fish will not result in adding it to the Quickslotbar.
 Only you choose what Item you want in the Quickslotbar.
