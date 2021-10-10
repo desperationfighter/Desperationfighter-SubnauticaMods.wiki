@@ -1,6 +1,6 @@
 requirements
-QModManager 4 	Minimum 4.0.4
-VersionChecker 	Minimum 1.2.1 (OPTIONAL)
+* QModManager 4 - Minimum 4.0.4
+* VersionChecker - Minimum 1.2.1 (OPTIONAL)
 ***
 
 
