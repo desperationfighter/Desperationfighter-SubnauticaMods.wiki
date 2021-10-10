@@ -1,6 +1,6 @@
 requirements
-* QModManager 4 - 4.1.4
-* SMLHelper Zero - 2.9.7
+* QModManager 4 - Minimum 4.1.4
+* SMLHelper Zero - Minimum 2.9.7
 * VersionChecker - A version checking utility for Subnautica Below Zero mods - Minimum 1.3.1.1 (OPTIONAL)
 
 ***
