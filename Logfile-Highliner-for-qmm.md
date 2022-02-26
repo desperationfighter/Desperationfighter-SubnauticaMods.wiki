@@ -35,4 +35,5 @@ How to use:
 1. Open Logfile
 2. Go to Language
 3. Select the Imported Language. (Will always stay on the bottum of the list)
+
 ![HoToUse_1](https://user-images.githubusercontent.com/76217485/155844077-079943d4-0dd5-47db-a26c-a466cb763f69.png)
