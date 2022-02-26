@@ -20,16 +20,19 @@ I maybe update it time by time when adding mods to the list but mostly you are o
 
 How to install:
 
-1. Download File
-2. Open Notepad++
-3. Go to Language
-4. Select User Define Language
-5. Define your Language
-6. Select "Import"
-7. Select downloaded file.
+Start with downloading the UDL File
+Then Open Notepad++
+![HowToInstall_1](https://user-images.githubusercontent.com/76217485/155844095-ec908e4f-f280-4fa7-b8c1-82ca9878c25b.png)
+1. Go to Language
+2. Select User Define Language
+3. Define your Language
+![HowToInstall_2](https://user-images.githubusercontent.com/76217485/155844097-555ba16b-721d-47af-996b-0f99b178391f.png)
+4. Select "Import"
+5. Select downloaded file.
 
 How to use:
 
 1. Open Logfile
 2. Go to Language
 3. Select the Imported Language. (Will always stay on the bottum of the list)
+![HoToUse_1](https://user-images.githubusercontent.com/76217485/155844077-079943d4-0dd5-47db-a26c-a466cb763f69.png)
