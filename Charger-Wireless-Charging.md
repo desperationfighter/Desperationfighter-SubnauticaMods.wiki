@@ -38,8 +38,7 @@ Look at the Ingame Mod Menu for Setting.
 If the Mod is closed you can alternativ change setting in the "config.json" file in the Mod Folder.
 
 Plans for the Future (I don’t give any guarantee)
-Currently no plans.
-Feel free to inform me if you want any translation. I will try to integrate it.
+-> Currently no plans.
 
 Special Thanks
 To EldritchCarMaker for giving me some coding advices including Unity related questions.
